@@ -33,6 +33,7 @@ shipping things nobody asked for, on domains nobody can pronounce.
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rokiko2026&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rokiko2026&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
 
 ![Streak](https://streak-stats.demolab.com?user=rokiko2026&theme=tokyonight&hide_border=true&background=0d1117)
 
