@@ -34,6 +34,8 @@ shipping things nobody asked for, on domains nobody can pronounce.
 
 ![Streak](https://streak-stats.demolab.com?user=rokiko2026&theme=tokyonight&hide_border=true&background=0d1117)
 
+![Contributions](https://ghchart.rshah.org/7aa2f7/rokiko2026)
+
 </div>
 
 ---
