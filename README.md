@@ -2,7 +2,7 @@
 
 # Rokiko
 
-`build · break · rebuild`
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=build+%C2%B7+break+%C2%B7+rebuild;shipping+things+nobody+asked+for)](https://git.io/typing-svg)
 
 [Blog](https://rokiko.dpdns.org) · [Games](https://nmsl.kz.ci)
 
@@ -31,7 +31,6 @@ shipping things nobody asked for, on domains nobody can pronounce.
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rokiko2026&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rokiko2026&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
 
 ![Streak](https://streak-stats.demolab.com?user=rokiko2026&theme=tokyonight&hide_border=true&background=0d1117)
 
