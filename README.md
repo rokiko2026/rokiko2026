@@ -6,6 +6,8 @@
 
 [Blog](https://rokiko.dpdns.org) · [Games](https://nmsl.kz.ci)
 
+![Visitors](https://komarev.com/ghpvc/?username=rokiko2026&color=7aa2f7&style=flat-square&label=visitors)
+
 </div>
 
 ---
