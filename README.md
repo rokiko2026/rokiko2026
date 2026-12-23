@@ -36,7 +36,13 @@ shipping things nobody asked for, on domains nobody can pronounce.
 
 ![Streak](https://streak-stats.demolab.com?user=rokiko2026&theme=tokyonight&hide_border=true&background=0d1117)
 
-![Contributions](https://ghchart.rshah.org/7aa2f7/rokiko2026)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rokiko2026/rokiko2026/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rokiko2026/rokiko2026/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rokiko2026/rokiko2026/output/github-contribution-grid-snake.svg">
+</picture>
+
+![](./profile-3d-contrib/profile-night-view.svg)
 
 </div>
 
